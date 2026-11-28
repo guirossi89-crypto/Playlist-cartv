@@ -1,32 +1,34 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-11-28T16:58:16.217134+00:00
+- Execução: 2026-11-28T22:51:26.058287+00:00
 - Canais publicados: 196
 - Fontes testadas: 1077
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 6
-- Testes contínuos sem falhas e IEC ≥ 75: 6
-- IEC médio das amostras válidas: 91.2/100
+- Testes contínuos válidos: 9
+- Testes contínuos sem falhas e IEC ≥ 75: 8
+- IEC médio das amostras válidas: 93.3/100
 
-## Melhoraram (2)
+## Melhoraram (8)
 
-- nick jr. club (united states) br — score 0.843 → 0.875
-- pluto tv historia (united states) — score 0.918 → 0.950
+- band — score 0.686 → 0.757
+- fifa+ português — score 0.947 → 0.979
+- geekdot — score 0.835 → 0.867
+- globo rpc maringá hd — score 0.717 → 0.781
+- globo rpc paranavaí hd — score 0.214 → 0.279
+- globo rpc ponta grossa hd — score 0.536 → 0.603
+- nbx tv kids — score 0.818 → 0.849
+- sbt — score 0.940 → 0.974
 
-## Pioraram (5)
+## Pioraram (0)
 
-- globo rpc curitiba hd — score 0.587 → 0.552
-- globo rpc maringá hd — score 0.773 → 0.717
-- globo rpc ponta grossa hd — score 0.593 → 0.536
-- nickelodeon — score 0.943 → 0.758
-- tv parana turismo (720p) [not 24/7] — score 0.887 → 0.823
+- Nenhum.
 
 ## Trocaram de fonte (1)
 
-- record news — fonte anterior: Record News [HD · 1280x720] | nova: Record News [HD · 1280x720]
+- band — fonte anterior: Band [Fonte 8] | nova: Band [HD · 1280x720]
 
 ## Desapareceram (0)
 
@@ -36,13 +38,14 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (67)
+## Preservados/restaurados por proteção de identidade (66)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - amc latin america brazil — AMC Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - animal planet — Animal Planet [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - anime channel tv — Anime Channel TV [SD · 640x360] (fonte publicada preservada; falha automática não remove identidade)
+- axn — AXN [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - band news — Band News [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - bis — BIS [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - blitstv — Blitstv (fonte publicada preservada; falha automática não remove identidade)
@@ -58,19 +61,16 @@
 - discovery home & health — Discovery Home & Health [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery id — Discovery ID [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery kids — Discovery Kids [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- discovery kids latin america brazil (720p) [geo-blocked] — Discovery Kids Latin America Brazil (720p) [Geo-blocked] (fonte publicada preservada; falha automática não remove identidade)
 - discovery science — Discovery Science [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery theater — Discovery Theater [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery turbo — Discovery Turbo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery world — Discovery World [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- discovery world brazil (720p) [geo-blocked] — Discovery World Brazil (720p) [Geo-blocked] (fonte publicada preservada; falha automática não remove identidade)
 - espn 2 — ESPN 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 5 — ESPN 5 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 6 — ESPN 6 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -91,14 +91,15 @@
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere clubes — Premiere Clubes [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - record — Record [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- redetv! parana — RedeTV! Parana (fonte publicada preservada; falha automática não remove identidade)
 - sbt rondonopolis — SBT Rondonopolis (fonte publicada preservada; falha automática não remove identidade)
 - sony movies — SONY Movies [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - space — Space [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sportv 2 — SporTV 2 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - sportv 3 — SporTV 3 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- studio universal latin america brazil — Studio Universal Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - telecine action — Telecine Action [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - telecine pipoca — Telecine Pipoca [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- telecine premium — Telecine Premium [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
 - tiktok radio brasil — TikTok Radio Brasil (1080p) (fonte publicada preservada; falha automática não remove identidade)
 - tnt — TNT [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - tv rá tim bum — TV Rá Tim Bum [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)

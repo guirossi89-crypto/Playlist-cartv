@@ -1,45 +1,32 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-11-28T08:02:10.241250+00:00
+- Execução: 2026-11-28T16:58:16.217134+00:00
 - Canais publicados: 196
 - Fontes testadas: 1077
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 10
-- Testes contínuos sem falhas e IEC ≥ 75: 5
-- IEC médio das amostras válidas: 81.8/100
+- Testes contínuos válidos: 6
+- Testes contínuos sem falhas e IEC ≥ 75: 6
+- IEC médio das amostras válidas: 91.2/100
 
-## Melhoraram (4)
+## Melhoraram (2)
 
-- fish tv — score 0.815 → 0.892
-- globo rpc curitiba hd — score 0.518 → 0.587
-- globo rpc foz do iguaçu fhd — score 0.447 → 0.501
-- globo rpc ponta grossa fhd — score 0.240 → 0.273
+- nick jr. club (united states) br — score 0.843 → 0.875
+- pluto tv historia (united states) — score 0.918 → 0.950
 
-## Pioraram (14)
+## Pioraram (5)
 
-- bet pluto tv br — score 0.883 → 0.853
-- cine terror br — score 0.824 → 0.789
-- globo rpc londrina hd — score 0.570 → 0.530
-- mtv biggest pop — score 0.857 → 0.820
-- mtv catfish (united states) br — score 0.902 → 0.872
-- mtv jovens e maes — score 0.899 → 0.869
-- nickelodeon classico — score 0.888 → 0.853
-- o reino infantil — score 0.896 → 0.861
-- pluto tv cine classicos — score 0.904 → 0.872
-- pluto tv filmes aventura — score 0.815 → 0.784
-- pluto tv turbo — score 0.823 → 0.786
-- pluto tv viagens — score 0.821 → 0.785
-- smithsonian channel pluto tv — score 0.877 → 0.821
-- turma da monica — score 0.929 → 0.899
+- globo rpc curitiba hd — score 0.587 → 0.552
+- globo rpc maringá hd — score 0.773 → 0.717
+- globo rpc ponta grossa hd — score 0.593 → 0.536
+- nickelodeon — score 0.943 → 0.758
+- tv parana turismo (720p) [not 24/7] — score 0.887 → 0.823
 
-## Trocaram de fonte (3)
+## Trocaram de fonte (1)
 
-- globo rpc curitiba hd — fonte anterior: GLOBO RPC CURITIBA HD | nova: GLOBO RPC CURITIBA HD
 - record news — fonte anterior: Record News [HD · 1280x720] | nova: Record News [HD · 1280x720]
-- rede gospel — fonte anterior: Rede Gospel [FHD · 1920x1080] | nova: Rede Gospel (1080p)
 
 ## Desapareceram (0)
 
@@ -49,12 +36,13 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (64)
+## Preservados/restaurados por proteção de identidade (67)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - amc latin america brazil — AMC Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - animal planet — Animal Planet [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
+- anime channel tv — Anime Channel TV [SD · 640x360] (fonte publicada preservada; falha automática não remove identidade)
 - band news — Band News [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - bis — BIS [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - blitstv — Blitstv (fonte publicada preservada; falha automática não remove identidade)
@@ -70,16 +58,19 @@
 - discovery home & health — Discovery Home & Health [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery id — Discovery ID [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery kids — Discovery Kids [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- discovery kids latin america brazil (720p) [geo-blocked] — Discovery Kids Latin America Brazil (720p) [Geo-blocked] (fonte publicada preservada; falha automática não remove identidade)
 - discovery science — Discovery Science [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery theater — Discovery Theater [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery turbo — Discovery Turbo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery world — Discovery World [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
+- discovery world brazil (720p) [geo-blocked] — Discovery World Brazil (720p) [Geo-blocked] (fonte publicada preservada; falha automática não remove identidade)
 - espn 2 — ESPN 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 5 — ESPN 5 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 6 — ESPN 6 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc paranavaí hd — GLOBO RPC PARANAVAÍ HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -92,16 +83,15 @@
 - hbo2 — HBO2 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - history 2 — History 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - history 2 latin america brazil — History 2 Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
-- jetsons tv — Jetsons TV [SD · 640x480] (fonte publicada preservada; falha automática não remove identidade)
 - kpoptv play — KpopTV Play (576p) (fonte publicada preservada; falha automática não remove identidade)
 - megapix — Megapix [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
-- nickelodeon — Nickelodeon [SD · 854x480] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 6 — Premiere 6 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 7 — Premiere 7 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere clubes — Premiere Clubes [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - record — Record [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- redetv! parana — RedeTV! Parana (fonte publicada preservada; falha automática não remove identidade)
 - sbt rondonopolis — SBT Rondonopolis (fonte publicada preservada; falha automática não remove identidade)
 - sony movies — SONY Movies [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - space — Space [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)

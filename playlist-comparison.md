@@ -1,31 +1,34 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-11-30T03:32:43.526651+00:00
+- Execução: 2026-11-30T15:42:50.722492+00:00
 - Canais publicados: 196
 - Fontes testadas: 1077
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 7
-- Testes contínuos sem falhas e IEC ≥ 75: 5
-- IEC médio das amostras válidas: 87.1/100
+- Testes contínuos válidos: 8
+- Testes contínuos sem falhas e IEC ≥ 75: 6
+- IEC médio das amostras válidas: 78.9/100
 
-## Melhoraram (2)
+## Melhoraram (6)
 
-- globo rpc foz do iguaçu fhd — score 0.461 → 0.508
-- globo rpc ponta grossa fhd — score 0.245 → 0.296
+- classique faroeste — score 0.900 → 0.936
+- geekdot — score 0.539 → 0.616
+- gospel cartoon — score 0.921 → 0.953
+- rede gospel — score 0.890 → 0.927
+- sbt nacional — score 0.905 → 0.939
+- tooncast — score 0.864 → 0.898
 
 ## Pioraram (3)
 
-- geekdot — score 0.589 → 0.539
-- globo rpc ponta grossa hd — score 0.568 → 0.536
-- rede crianças — score 0.852 → 0.737
+- globo rpc foz do iguaçu fhd — score 0.508 → 0.456
+- lamore rock show webtv — score 0.866 → 0.709
+- pluto tv cine comedia (united states) br — score 0.935 → 0.828
 
-## Trocaram de fonte (2)
+## Trocaram de fonte (0)
 
-- globo rpc curitiba fhd — fonte anterior: GLOBO RPC CURITIBA FHD | nova: GLOBO RPC CURITIBA FHD
-- globo rpc ponta grossa hd — fonte anterior: GLOBO RPC PONTA GROSSA HD | nova: GLOBO RPC PONTA GROSSA HD
+- Nenhum.
 
 ## Desapareceram (0)
 
@@ -35,7 +38,7 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (71)
+## Preservados/restaurados por proteção de identidade (68)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
@@ -66,14 +69,14 @@
 - espn 6 — ESPN 6 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc curitiba fhd — GLOBO RPC CURITIBA FHD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc curitiba hd — GLOBO RPC CURITIBA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc maringá hd — GLOBO RPC MARINGÁ HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc paranavaí hd — GLOBO RPC PARANAVAÍ HD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- gospel cartoon — Gospel Cartoon [SD · 640x360] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo family — HBO Family [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo mundi — HBO Mundi [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -87,7 +90,6 @@
 - kpoptv play — KpopTV Play (576p) (fonte publicada preservada; falha automática não remove identidade)
 - megapix — Megapix [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
-- pluto tv cine comedia (united states) br — Pluto TV Cine Comedia (United States) BR (fonte publicada preservada; falha automática não remove identidade)
 - premiere 6 — Premiere 6 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 7 — Premiere 7 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
@@ -102,8 +104,6 @@
 - telecine pipoca — Telecine Pipoca [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - tiktok radio brasil — TikTok Radio Brasil (1080p) (fonte publicada preservada; falha automática não remove identidade)
 - tnt — TNT [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- tooncast — Tooncast [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- tv mana brasil — TV Mana Brasil (1080p) (fonte publicada preservada; falha automática não remove identidade)
 - tv rá tim bum — TV Rá Tim Bum [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
 - universal premiere — Universal Premiere [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - universal reality — Universal Reality [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)

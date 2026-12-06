@@ -1,33 +1,29 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-06T04:01:45.598842+00:00
+- Execução: 2026-12-06T13:41:20.991239+00:00
 - Canais publicados: 195
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 1
-- Testes contínuos sem falhas e IEC ≥ 75: 1
-- IEC médio das amostras válidas: 97.0/100
+- Testes contínuos válidos: 0
+- Testes contínuos sem falhas e IEC ≥ 75: 0
+- IEC médio das amostras válidas: 0.0/100
 
-## Melhoraram (7)
+## Melhoraram (2)
 
-- classique faroeste — score 0.900 → 0.938
-- discovery kids latin america brazil (720p) [geo-blocked] — score 0.912 → 0.945
-- discovery world brazil (720p) [geo-blocked] — score 0.915 → 0.948
-- globo rpc maringá hd — score 0.694 → 0.762
-- nbx tv kids — score 0.901 → 0.935
-- nicktoons brasil — score 0.917 → 0.947
-- sbt — score 0.944 → 0.986
+- geekdot — score 0.593 → 0.631
+- globo rpc curitiba — score 0.793 → 0.843
 
-## Pioraram (1)
+## Pioraram (0)
 
-- playtv — score 0.869 → 0.674
+- Nenhum.
 
-## Trocaram de fonte (1)
+## Trocaram de fonte (2)
 
-- tv cultura — fonte anterior: TV Cultura [SD · 960x540] | nova: TV Cultura [FHD · 1920x1080]
+- ge tv — fonte anterior: GE TV [FHD · 1920x1080] | nova: GE TV [FHD · 1920x1080]
+- tv cultura — fonte anterior: TV Cultura [FHD · 1920x1080] | nova: TV Cultura [SD · 960x540]
 
 ## Desapareceram (0)
 
@@ -37,7 +33,7 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (79)
+## Preservados/restaurados por proteção de identidade (82)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - a&e latin america brazil — A&E Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
@@ -73,9 +69,14 @@
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc foz do iguaçu fhd — GLOBO RPC FOZ DO IGUAÇU FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc maringá hd — GLOBO RPC MARINGÁ HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc paranavaí hd — GLOBO RPC PARANAVAÍ HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc ponta grossa fhd — GLOBO RPC PONTA GROSSA FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc ponta grossa hd — GLOBO RPC PONTA GROSSA HD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -92,7 +93,6 @@
 - kpoptv play — KpopTV Play (576p) (fonte publicada preservada; falha automática não remove identidade)
 - megapix — Megapix [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
-- oggy e as baratas tontas — Oggy e as Baratas Tontas (fonte publicada preservada; falha automática não remove identidade)
 - premiere 6 — Premiere 6 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 7 — Premiere 7 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
@@ -100,7 +100,6 @@
 - record — Record [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - retro cartoon — Retro Cartoon (720p) (fonte publicada preservada; falha automática não remove identidade)
 - retrô cartoon — Retrô Cartoon [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- sbc kids — SBC Kids [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - sbt rondonopolis — SBT Rondonopolis (fonte publicada preservada; falha automática não remove identidade)
 - sony channel — Sony Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sony movies — SONY Movies [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)

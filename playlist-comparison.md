@@ -1,46 +1,34 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-09T16:59:42.408276+00:00
+- Execução: 2026-12-10T06:57:54.229945+00:00
 - Canais publicados: 195
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 5
-- Testes contínuos sem falhas e IEC ≥ 75: 5
-- IEC médio das amostras válidas: 90.2/100
+- Testes contínuos válidos: 4
+- Testes contínuos sem falhas e IEC ≥ 75: 4
+- IEC médio das amostras válidas: 87.0/100
 
-## Melhoraram (9)
+## Melhoraram (3)
 
-- band — score 0.688 → 0.746
-- globo rpc guarapuava hd — score 0.495 → 0.551
-- globo rpc ponta grossa fhd — score 0.305 → 0.355
-- mtv pluto tv br — score 0.766 → 0.804
-- oggy e as baratas tontas — score 0.727 → 0.801
-- pluto tv cine inspiracao — score 0.769 → 0.863
-- pluto tv desenhos classicos — score 0.805 → 0.917
-- pluto tv investigacao — score 0.856 → 0.890
-- pluto tv junior — score 0.861 → 0.932
+- globo rpc londrina hd — score 0.492 → 0.550
+- globo rpc ponta grossa hd — score 0.594 → 0.625
+- pluto tv filmes aventura — score 0.796 → 0.907
 
-## Pioraram (11)
+## Pioraram (5)
 
-- dumdum — score 0.932 → 0.901
-- globo rpc paranavaí hd — score 0.332 → 0.299
-- mtv jovens e maes — score 0.955 → 0.801
-- mtv shore — score 0.864 → 0.803
-- nbx tv kids — score 0.926 → 0.893
-- nick jr. club (united states) br — score 0.871 → 0.832
-- nickelodeon classico — score 0.879 → 0.838
-- o reino infantil — score 0.904 → 0.799
-- pluto tv esportes — score 0.914 → 0.872
-- sbt news — score 0.876 → 0.844
-- telecine cult — score 0.930 → 0.879
+- band — score 0.746 → 0.682
+- cnn brasil — score 0.935 → 0.858
+- globo rpc curitiba — score 0.807 → 0.733
+- pluto tv filmes acao — score 0.950 → 0.895
+- sony channel — score 0.891 → 0.849
 
 ## Trocaram de fonte (2)
 
-- band — fonte anterior: Band [Fonte 8] | nova: Band [HD · 1280x720]
-- jovem pan news — fonte anterior: Jovem Pan News [Fonte 2] | nova: Jovem Pan News [Fonte 20]
+- band — fonte anterior: Band [HD · 1280x720] | nova: Band [Fonte 8]
+- cnn brasil — fonte anterior: CNN Brasil (1080p) | nova: CNN Brasil [Fonte 7]
 
 ## Desapareceram (0)
 
@@ -50,7 +38,7 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (71)
+## Preservados/restaurados por proteção de identidade (69)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
@@ -66,7 +54,6 @@
 - cartoonito — Cartoonito [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - cazetv — CazeTV (fonte publicada preservada; falha automática não remove identidade)
 - cinemax — Cinemax [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- classique faroeste — Classique Faroeste [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - curta — Curta [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel — Discovery Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel latin america brazil — Discovery Channel Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
@@ -77,15 +64,15 @@
 - discovery theater — Discovery Theater [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery turbo — Discovery Turbo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery world — Discovery World [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
+- dumdum — DumDum [SD · 720x576] (fonte publicada preservada; falha automática não remove identidade)
 - espn 2 — ESPN 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 5 — ESPN 5 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 6 — ESPN 6 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc foz do iguaçu fhd — GLOBO RPC FOZ DO IGUAÇU FHD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc maringá hd — GLOBO RPC MARINGÁ HD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -110,7 +97,6 @@
 - retrô cartoon — Retrô Cartoon [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sbt nacional — SBT Nacional (1080p) (fonte publicada preservada; falha automática não remove identidade)
 - sbt rondonopolis — SBT Rondonopolis (fonte publicada preservada; falha automática não remove identidade)
-- sony channel — Sony Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sony movies — SONY Movies [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - space — Space [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sportv 2 — SporTV 2 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)

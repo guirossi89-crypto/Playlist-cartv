@@ -1,6 +1,6 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-10T06:57:54.229945+00:00
+- Execução: 2026-12-11T00:21:08.481920+00:00
 - Canais publicados: 195
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
@@ -8,27 +8,23 @@
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
 - Testes contínuos válidos: 4
-- Testes contínuos sem falhas e IEC ≥ 75: 4
-- IEC médio das amostras válidas: 87.0/100
+- Testes contínuos sem falhas e IEC ≥ 75: 3
+- IEC médio das amostras válidas: 85.8/100
 
-## Melhoraram (3)
+## Melhoraram (1)
 
-- globo rpc londrina hd — score 0.492 → 0.550
-- globo rpc ponta grossa hd — score 0.594 → 0.625
-- pluto tv filmes aventura — score 0.796 → 0.907
+- band — score 0.682 → 0.737
 
-## Pioraram (5)
+## Pioraram (4)
 
-- band — score 0.746 → 0.682
-- cnn brasil — score 0.935 → 0.858
-- globo rpc curitiba — score 0.807 → 0.733
-- pluto tv filmes acao — score 0.950 → 0.895
-- sony channel — score 0.891 → 0.849
+- fifa+ português — score 0.972 → 0.940
+- globo rpc cascavel hd — score 0.310 → 0.267
+- globo rpc guarapuava hd — score 0.547 → 0.480
+- pluto tv historia (united states) — score 0.940 → 0.808
 
-## Trocaram de fonte (2)
+## Trocaram de fonte (1)
 
-- band — fonte anterior: Band [HD · 1280x720] | nova: Band [Fonte 8]
-- cnn brasil — fonte anterior: CNN Brasil (1080p) | nova: CNN Brasil [Fonte 7]
+- band — fonte anterior: Band [Fonte 8] | nova: Band [HD · 1280x720]
 
 ## Desapareceram (0)
 
@@ -38,7 +34,7 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (69)
+## Preservados/restaurados por proteção de identidade (74)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
@@ -55,6 +51,7 @@
 - cazetv — CazeTV (fonte publicada preservada; falha automática não remove identidade)
 - cinemax — Cinemax [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - curta — Curta [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- despertar tv — Despertar TV (720p) (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel — Discovery Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel latin america brazil — Discovery Channel Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - discovery home & health — Discovery Home & Health [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -64,17 +61,20 @@
 - discovery theater — Discovery Theater [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery turbo — Discovery Turbo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery world — Discovery World [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- dumdum — DumDum [SD · 720x576] (fonte publicada preservada; falha automática não remove identidade)
 - espn 2 — ESPN 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 5 — ESPN 5 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - espn 6 — ESPN 6 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc foz do iguaçu fhd — GLOBO RPC FOZ DO IGUAÇU FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc maringá hd — GLOBO RPC MARINGÁ HD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc ponta grossa fhd — GLOBO RPC PONTA GROSSA FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc ponta grossa hd — GLOBO RPC PONTA GROSSA HD (fonte publicada preservada; falha automática não remove identidade)
 - globonews — GloboNews [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - gnt — GNT [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- gospel cartoon — Gospel Cartoon [SD · 640x360] (fonte publicada preservada; falha automática não remove identidade)
 - hbo — HBO [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo family — HBO Family [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo mundi — HBO Mundi [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -93,6 +93,7 @@
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere clubes — Premiere Clubes [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - record — Record [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
+- rede crianças — Rede Crianças [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - retro cartoon — Retro Cartoon (720p) (fonte publicada preservada; falha automática não remove identidade)
 - retrô cartoon — Retrô Cartoon [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sbt nacional — SBT Nacional (1080p) (fonte publicada preservada; falha automática não remove identidade)

@@ -1,78 +1,96 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-18T01:33:21.009863+00:00
+- Execução: 2026-12-18T08:28:09.622585+00:00
 - Canais publicados: 214
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 7
-- Testes contínuos sem falhas e IEC ≥ 75: 4
-- IEC médio das amostras válidas: 84.4/100
+- Testes contínuos válidos: 6
+- Testes contínuos sem falhas e IEC ≥ 75: 6
+- IEC médio das amostras válidas: 89.3/100
 
-## Melhoraram (22)
+## Melhoraram (35)
 
-- animal planet — score 0.246 → 0.278
-- canal off — score 0.273 → 0.316
-- cartoon network — score 0.243 → 0.305
-- cartoonito — score 0.302 → 0.332
-- combate — score 0.241 → 0.280
-- discovery kids — score 0.282 → 0.325
-- espn 2 — score 0.271 → 0.326
-- espn 5 — score 0.257 → 0.292
-- espn 6 — score 0.254 → 0.317
-- globo rpc curitiba — score 0.731 → 0.765
-- globonews — score 0.241 → 0.302
-- gnt — score 0.273 → 0.336
-- hbo family — score 0.296 → 0.335
-- hbo plus — score 0.287 → 0.329
-- hbo pop — score 0.297 → 0.333
-- history 2 — score 0.272 → 0.331
-- megapix — score 0.286 → 0.327
-- premiere 3 — score 0.287 → 0.327
-- premiere clubes — score 0.275 → 0.326
-- sony channel — score 0.305 → 0.816
-- sportv — score 0.298 → 0.333
-- telecine pipoca — score 0.295 → 0.326
+- band news — score 0.294 → 0.380
+- cazetv 1 — score 0.317 → 0.375
+- cnn brasil — score 0.860 → 0.901
+- discovery channel — score 0.329 → 0.361
+- discovery home & health — score 0.325 → 0.379
+- discovery id — score 0.339 → 0.378
+- discovery kids latin america brazil (720p) [geo-blocked] — score 0.915 → 0.947
+- discovery science — score 0.321 → 0.358
+- discovery theater — score 0.311 → 0.362
+- discovery turbo — score 0.315 → 0.385
+- geekdot — score 0.691 → 0.724
+- globo rj — score 0.321 → 0.371
+- globo rpc foz do iguaçu fhd — score 0.469 → 0.535
+- globo rpc maringá hd — score 0.662 → 0.716
+- globo sp — score 0.327 → 0.376
+- hbo mundi — score 0.327 → 0.362
+- hbo plus — score 0.329 → 0.377
+- hbo2 — score 0.311 → 0.380
+- history — score 0.850 → 0.893
+- kuriakos kids — score 0.683 → 0.729
+- nickelodeon — score 0.930 → 0.960
+- paramount plus 1 — score 0.331 → 0.397
+- premiere clubes — score 0.326 → 0.359
+- record — score 0.323 → 0.360
+- sbt — score 0.943 → 0.975
+- sony channel — score 0.816 → 0.859
+- space — score 0.336 → 0.377
+- sportv — score 0.333 → 0.376
+- sportv 2 — score 0.311 → 0.346
+- studio universal — score 0.311 → 0.380
+- telecine action — score 0.336 → 0.388
+- telecine pipoca — score 0.326 → 0.379
+- tnt — score 0.317 → 0.354
+- tooncast — score 0.851 → 0.907
+- tv evangelizar — score 0.829 → 0.885
 
-## Pioraram (8)
+## Pioraram (6)
 
-- globo rpc cascavel hd — score 0.336 → 0.273
-- globo rpc ponta grossa hd — score 0.607 → 0.571
-- history — score 0.881 → 0.850
-- telecine cult — score 0.877 → 0.841
-- telecine premium — score 0.802 → 0.767
-- telecine touch — score 0.877 → 0.842
-- tooncast — score 0.895 → 0.851
-- tv evangelizar — score 0.872 → 0.829
+- cazetv 2 — score 0.322 → 0.291
+- espn 5 — score 0.292 → 0.256
+- globo rpc guarapuava hd — score 0.516 → 0.483
+- globo rpc londrina hd — score 0.536 → 0.500
+- globo rpc ponta grossa fhd — score 0.352 → 0.322
+- gloob — score 0.330 → 0.298
 
-## Trocaram de fonte (24)
+## Trocaram de fonte (31)
 
 - a&e — fonte anterior: A&E [HD · 1280x720] | nova: A&E [HD · 1280x720]
-- amc — fonte anterior: AMC [HD · 1280x720] | nova: AMC [HD · 1280x720]
 - animal planet — fonte anterior: Animal Planet [HD · 1280x720] | nova: Animal Planet [HD · 1280x720]
-- cartoonito — fonte anterior: Cartoonito [HD · 1280x720] | nova: Cartoonito [HD · 1280x720]
-- cinemax — fonte anterior: Cinemax [HD · 1280x720] | nova: Cinemax [HD · 1280x720]
-- combate — fonte anterior: Combate [HD · 1280x720] | nova: Combate [HD · 1280x720]
-- discovery theater — fonte anterior: Discovery Theater [HD · 1280x720] | nova: Discovery Theater [HD · 1280x720]
+- band news — fonte anterior: Band News [HD · 1280x720] | nova: Band News [HD · 1280x720]
+- canal off — fonte anterior: Canal OFF [HD · 1280x720] | nova: Canal OFF [HD · 1280x720]
+- cartoon network — fonte anterior: Cartoon Network [HD · 1280x720] | nova: Cartoon Network [HD · 1280x720]
+- cazetv 2 — fonte anterior: CazeTV 2 [HD · 1280x720] | nova: CazeTV 2 [HD · 1280x720]
+- discovery id — fonte anterior: Discovery ID [HD · 1280x720] | nova: Discovery ID [HD · 1280x720]
+- discovery kids — fonte anterior: Discovery Kids [HD · 1280x720] | nova: Discovery Kids [HD · 1280x720]
+- discovery science — fonte anterior: Discovery Science [HD · 1280x720] | nova: Discovery Science [HD · 1280x720]
 - discovery world — fonte anterior: Discovery World [HD · 1280x720] | nova: Discovery World [HD · 1280x720]
-- ge tv — fonte anterior: GE TV [FHD · 1920x1080] | nova: GE TV [FHD · 1920x1080]
+- espn 2 — fonte anterior: ESPN 2 [HD · 1280x720] | nova: ESPN 2 [HD · 1280x720]
+- espn 6 — fonte anterior: ESPN 6 [HD · 1280x720] | nova: ESPN 6 [HD · 1280x720]
 - globo rpc ponta grossa hd — fonte anterior: GLOBO RPC PONTA GROSSA HD | nova: GLOBO RPC PONTA GROSSA HD
+- globo sp — fonte anterior: Globo SP [HD · 1280x720] | nova: Globo SP [HD · 1280x720]
+- gloob — fonte anterior: Gloob [HD · 1280x720] | nova: Gloob [HD · 1280x720]
 - gnt — fonte anterior: GNT [HD · 1280x720] | nova: GNT [HD · 1280x720]
 - hbo mundi — fonte anterior: HBO Mundi [HD · 1280x720] | nova: HBO Mundi [HD · 1280x720]
-- hbo pop — fonte anterior: HBO Pop [HD · 1280x720] | nova: HBO Pop [HD · 1280x720]
+- hbo plus — fonte anterior: HBO Plus [HD · 1280x720] | nova: HBO Plus [HD · 1280x720]
 - hbo2 — fonte anterior: HBO2 [HD · 1280x720] | nova: HBO2 [HD · 1280x720]
 - history 2 — fonte anterior: History 2 [HD · 1280x720] | nova: History 2 [HD · 1280x720]
-- megapix — fonte anterior: Megapix [HD · 1280x720] | nova: Megapix [HD · 1280x720]
-- mtv — fonte anterior: MTV [HD · 1280x720] | nova: MTV [HD · 1280x720]
-- sbt news — fonte anterior: SBT News [HD · 1280x720] | nova: SBT News [Fonte 7]
-- sony channel — fonte anterior: Sony Channel [HD · 1280x720] | nova: Sony Channel [HD · 1280x720]
+- jovem pan news — fonte anterior: Jovem Pan News [Fonte 20] | nova: Jovem Pan News [Fonte 2]
+- multishow — fonte anterior: Multishow [HD · 1280x720] | nova: Multishow [HD · 1280x720]
+- space — fonte anterior: Space [HD · 1280x720] | nova: Space [HD · 1280x720]
+- sportv — fonte anterior: SporTV [HD · 1280x720] | nova: SporTV [HD · 1280x720]
 - sportv 2 — fonte anterior: SporTV 2 [HD · 1280x720] | nova: SporTV 2 [HD · 1280x720]
-- telecine pipoca — fonte anterior: Telecine Pipoca [HD · 1280x720] | nova: Telecine Pipoca [HD · 1280x720]
-- tnt séries — fonte anterior: TNT Séries [HD · 1280x720] | nova: TNT Séries [HD · 1280x720]
+- studio universal — fonte anterior: Studio Universal [HD · 1280x720] | nova: Studio Universal [HD · 1280x720]
+- tcm — fonte anterior: TCM [HD · 1280x720] | nova: TCM [HD · 1280x720]
+- telecine action — fonte anterior: Telecine Action [HD · 1280x720] | nova: Telecine Action [HD · 1280x720]
 - universal tv — fonte anterior: Universal TV [HD · 1280x720] | nova: Universal TV [HD · 1280x720]
 - warner — fonte anterior: Warner [HD · 1280x720] | nova: Warner [HD · 1280x720]
+- x sports — fonte anterior: X Sports [HD · 1280x720] | nova: X Sports [HD · 1280x720]
 
 ## Desapareceram (0)
 
@@ -82,29 +100,26 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (32)
+## Preservados/restaurados por proteção de identidade (29)
 
 - amc latin america brazil — AMC Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - anime channel tv — Anime Channel TV [SD · 640x360] (fonte publicada preservada; falha automática não remove identidade)
+- band — Band [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - bis — BIS [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - blitstv — Blitstv (fonte publicada preservada; falha automática não remove identidade)
 - box kids tv — Box Kids TV [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - cazetv — CazeTV (fonte publicada preservada; falha automática não remove identidade)
 - curta — Curta [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel latin america brazil — Discovery Channel Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
+- discovery world brazil (720p) [geo-blocked] — Discovery World Brazil (720p) [Geo-blocked] (fonte publicada preservada; falha automática não remove identidade)
 - globo — Globo [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc foz do iguaçu fhd — GLOBO RPC FOZ DO IGUAÇU FHD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc paranavaí hd — GLOBO RPC PARANAVAÍ HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc ponta grossa fhd — GLOBO RPC PONTA GROSSA FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
 - hbo signature — HBO Signature [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo xtreme — HBO Xtreme [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - history 2 latin america brazil — History 2 Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - kpoptv play — KpopTV Play (576p) (fonte publicada preservada; falha automática não remove identidade)
-- kuriakos kids — Kuriakos Kids [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
-- nickelodeon — Nickelodeon [SD · 854x480] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 6 — Premiere 6 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 7 — Premiere 7 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)

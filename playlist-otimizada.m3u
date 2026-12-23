@@ -284,7 +284,7 @@ https://proxy-embedtv.proxyembedtv2.workers.dev/?id=amc&ext=.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://img.faz-o-eli.online/animalplanet.png" group-title="Documentários",Animal Planet [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=animalplanet&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=animalplanet&ext=.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://img.faz-o-eli.online/cartoonnetwork.png" group-title="Infantil",Cartoon Network [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -304,7 +304,7 @@ https://proxy-embedtv.proxyembedtv2.workers.dev/?id=history2&ext=.m3u8
 #EXTINF:-1 tvg-name="Megapix" tvg-logo="https://img.faz-o-eli.online/megapix.png" group-title="Filmes e Séries",Megapix [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=megapix&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=megapix&ext=.m3u8
 #EXTINF:-1 tvg-name="Multishow" tvg-logo="https://img.faz-o-eli.online/multishow.png" group-title="Variedades",Multishow [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -312,7 +312,7 @@ https://proxy-embedtv.proxyembedtv2.workers.dev/?id=multishow&ext=.m3u8
 #EXTINF:-1 tvg-name="Premiere 2" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=premiere2&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=premiere2&ext=.m3u8
 #EXTINF:-1 tvg-name="Premiere 3" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -320,7 +320,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=premiere3&ext=.m3u8
 #EXTINF:-1 tvg-name="Premiere 4" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 4 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=premiere4&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=premiere4&ext=.m3u8
 #EXTINF:-1 tvg-name="Premiere 5" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -340,7 +340,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=sportv2&ext=.m3u8
 #EXTINF:-1 tvg-name="SporTV 3" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=sportv3&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=sportv3&ext=.m3u8
 #EXTINF:-1 tvg-name="Canal OFF" tvg-logo="https://img.faz-o-eli.online/off.png" group-title="Esportes",Canal OFF [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -348,7 +348,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=off&ext=.m3u8
 #EXTINF:-1 tvg-name="Telecine Action" tvg-logo="https://img.faz-o-eli.online/telecineaction.png" group-title="Filmes e Séries",Telecine Action [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=telecineaction&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=telecineaction&ext=.m3u8
 #EXTINF:-1 tvg-name="Telecine Pipoca" tvg-logo="https://img.faz-o-eli.online/telecinepipoca.png" group-title="Filmes e Séries",Telecine Pipoca [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -364,7 +364,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=globosp&ext=.m3u8
 #EXTINF:-1 tvg-name="Cartoonito" tvg-logo="https://img.faz-o-eli.online/cartoonito.png" group-title="Infantil",Cartoonito [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=cartoonito&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=cartoonito&ext=.m3u8
 #EXTINF:-1 tvg-name="Cinemax" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -388,7 +388,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=espn&ext=.m3u8
 #EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://img.faz-o-eli.online/espn2.png" group-title="Esportes",ESPN 2 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=espn2&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=espn2&ext=.m3u8
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://img.faz-o-eli.online/espn4.png" group-title="Esportes",ESPN 4 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -400,7 +400,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=espn5&ext=.m3u8
 #EXTINF:-1 tvg-name="ESPN 6" tvg-logo="https://img.faz-o-eli.online/espn6.png" group-title="Esportes",ESPN 6 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=espn6&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=espn6&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -408,7 +408,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=hbo&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO2" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=hbo2&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=hbo2&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -416,11 +416,11 @@ https://proxy-embedtv.proxyembedtv2.workers.dev/?id=hbofamily&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO Mundi" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=hbomundi&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=hbomundi&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO Plus" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=hboplus&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=hboplus&ext=.m3u8
 #EXTINF:-1 tvg-name="HBO Pop" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -436,7 +436,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=space&ext=.m3u8
 #EXTINF:-1 tvg-name="TNT" tvg-logo="https://img.faz-o-eli.online/tnt.png" group-title="Filmes e Séries",TNT [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=tnt&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=tnt&ext=.m3u8
 #EXTINF:-1 tvg-name="TNT Séries" tvg-logo="https://img.faz-o-eli.online/tntseries.png" group-title="Filmes e Séries",TNT Séries [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -444,7 +444,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=tntseries&ext=.m3u8
 #EXTINF:-1 tvg-name="Universal TV" tvg-logo="https://img.faz-o-eli.online/universaltv.png" group-title="Filmes e Séries",Universal TV [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=universaltv&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=universaltv&ext=.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo" tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Documentários",Discovery Turbo [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -466,7 +466,7 @@ https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://img.faz-o-eli.online/espn3.png" group-title="Esportes",ESPN 3 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=espn3&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=espn3&ext=.m3u8
 #EXTINF:-1 tvg-name="Discovery ID" tvg-logo="https://mondrian.claro.com.br/channels/inverse/investigacao-discovery.png" group-title="Documentários",Discovery ID [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -474,7 +474,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=discoveryid&ext=.m3u8
 #EXTINF:-1 tvg-name="X Sports" tvg-logo="https://img.faz-o-eli.online/xsports.png" group-title="Esportes",X Sports [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv3.workers.dev/?id=xsports&ext=.m3u8
+https://proxy-embedtv.proxyembedtv2.workers.dev/?id=xsports&ext=.m3u8
 #EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" group-title="Religious",Rede Gospel [FHD · 1920x1080]
 https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" group-title="Religious",TV Evangelizar [HD · 1280x720]
@@ -482,7 +482,7 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Home &amp; Health" tvg-logo="https://img.faz-o-eli.online/discoveryhh.png" group-title="Documentários",Discovery Home & Health [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=discoveryhh&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=discoveryhh&ext=.m3u8
 #EXTINF:-1 tvg-name="Combate" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="Esportes",Combate [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -494,7 +494,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=studiouniversal&ext=.m3u8
 #EXTINF:-1 tvg-name="Gloob" tvg-logo="https://img.faz-o-eli.online/gloob.png" group-title="Infantil",Gloob [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=gloob&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=gloob&ext=.m3u8
 #EXTINF:-1 tvg-name="Discovery World" tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Documentários",Discovery World [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
@@ -514,7 +514,7 @@ https://proxy-embedtv.proxyembedtv3.workers.dev/?id=globorj&ext=.m3u8
 #EXTINF:-1 tvg-name="MTV" tvg-logo="https://img.faz-o-eli.online/mtv.png" group-title="Músicas",MTV [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
-https://proxy-embedtv.proxyembedtv2.workers.dev/?id=mtv&ext=.m3u8
+https://proxy-embedtv.proxyembedtv3.workers.dev/?id=mtv&ext=.m3u8
 #EXTINF:-1 tvg-name="Paramount Plus 1" tvg-logo="https://vipcanais.net/images/paramountplus.png" group-title="Filmes e Séries",Paramount Plus 1 [HD · 1280x720]
 #EXTVLCOPT:http-referrer=https://nexustvplay.bbroot.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36

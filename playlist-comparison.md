@@ -1,29 +1,35 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-28T01:20:59.941612+00:00
+- Execução: 2026-12-28T09:57:26.892431+00:00
 - Canais publicados: 214
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
 - Canais mantidos temporariamente: 0
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
-- Testes contínuos válidos: 5
-- Testes contínuos sem falhas e IEC ≥ 75: 4
-- IEC médio das amostras válidas: 85.6/100
+- Testes contínuos válidos: 7
+- Testes contínuos sem falhas e IEC ≥ 75: 6
+- IEC médio das amostras válidas: 91.7/100
 
-## Melhoraram (0)
+## Melhoraram (7)
 
-- Nenhum.
+- band — score 0.516 → 0.665
+- kuriakos kids — score 0.725 → 0.869
+- mtv reality (united states) — score 0.890 → 0.922
+- mytime movie network (brazil) — score 0.846 → 0.880
+- pluto tv esportes — score 0.863 → 0.952
+- pluto tv filmes acao — score 0.895 → 0.951
+- pluto tv filmes aventura — score 0.909 → 0.942
 
-## Pioraram (2)
+## Pioraram (3)
 
-- band — score 0.656 → 0.516
-- classique faroeste — score 0.954 → 0.885
+- geekdot — score 0.693 → 0.662
+- playtv — score 0.839 → 0.757
+- pluto tv ficcao cientifica — score 0.925 → 0.871
 
-## Trocaram de fonte (2)
+## Trocaram de fonte (1)
 
-- band — fonte anterior: Band [Fonte 8] | nova: Band [HD · 1280x720]
-- jovem pan news — fonte anterior: Jovem Pan News [Fonte 20] | nova: Jovem Pan News [FHD · 1920x1080]
+- band — fonte anterior: Band [HD · 1280x720] | nova: Band [Fonte 8]
 
 ## Desapareceram (0)
 
@@ -33,10 +39,9 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (99)
+## Preservados/restaurados por proteção de identidade (96)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- a&e latin america brazil — A&E Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc latin america brazil — AMC Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - animal planet — Animal Planet [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -54,7 +59,6 @@
 - cinemax — Cinemax [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - combate — Combate [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - curta — Curta [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
-- despertar tv — Despertar TV (720p) (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel — Discovery Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel latin america brazil — Discovery Channel Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - discovery home & health — Discovery Home & Health [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -94,16 +98,15 @@
 - hbo signature — HBO Signature [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo xtreme — HBO Xtreme [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - hbo2 — HBO2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
+- history — History [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - history 2 — History 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - history 2 latin america brazil — History 2 Latin America Brazil (720p) (fonte publicada preservada; falha automática não remove identidade)
 - kpoptv play — KpopTV Play (576p) (fonte publicada preservada; falha automática não remove identidade)
-- kuriakos kids — Kuriakos Kids [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - megapix — Megapix [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - mtv — MTV [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - multishow — Multishow [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
 - paramount plus 1 — Paramount Plus 1 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- playtv — PlayTV [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 2 — Premiere 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 3 — Premiere 3 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 4 — Premiere 4 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -112,10 +115,10 @@
 - premiere 7 — Premiere 7 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere 8 — Premiere 8 [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - premiere clubes — Premiere Clubes [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- rede crianças — Rede Crianças [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - retro cartoon — Retro Cartoon (720p) (fonte publicada preservada; falha automática não remove identidade)
 - retrô cartoon — Retrô Cartoon [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sbt rondonopolis — SBT Rondonopolis (fonte publicada preservada; falha automática não remove identidade)
+- sony channel — Sony Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sony movies — SONY Movies [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - space — Space [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - sportv — SporTV [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)

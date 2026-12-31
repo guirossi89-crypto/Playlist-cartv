@@ -1,6 +1,6 @@
 # Relatório comparativo da playlist
 
-- Execução: 2026-12-30T23:46:06.537551+00:00
+- Execução: 2026-12-31T06:48:02.243627+00:00
 - Canais publicados: 214
 - Fontes testadas: 1071
 - Fontes reaproveitadas do cache: 0
@@ -8,22 +8,17 @@
 - Canais preservados por estabilidade comprovada: 0
 - Testes de estabilidade contínua nesta execução: 12
 - Testes contínuos válidos: 9
-- Testes contínuos sem falhas e IEC ≥ 75: 1
-- IEC médio das amostras válidas: 72.2/100
+- Testes contínuos sem falhas e IEC ≥ 75: 0
+- IEC médio das amostras válidas: 66.2/100
 
 ## Melhoraram (1)
 
-- globo rpc ponta grossa fhd — score 0.339 → 0.375
+- globo rpc guarapuava hd — score 0.464 → 0.529
 
-## Pioraram (7)
+## Pioraram (2)
 
-- discovery kids latin america brazil (720p) [geo-blocked] — score 0.948 → 0.917
-- fifa+ português — score 0.985 → 0.946
-- geekdot — score 0.723 → 0.691
-- globo rpc foz do iguaçu fhd — score 0.547 → 0.475
-- mytime movie network (brazil) — score 0.877 → 0.841
-- playtv — score 0.767 → 0.676
-- sbt — score 0.970 → 0.938
+- comedy central pluto tv br — score 0.916 → 0.869
+- globo rpc maringá fhd — score 0.530 → 0.472
 
 ## Trocaram de fonte (0)
 
@@ -37,7 +32,7 @@
 
 - Nenhum.
 
-## Preservados/restaurados por proteção de identidade (142)
+## Preservados/restaurados por proteção de identidade (144)
 
 - a&e — A&E [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - amc — AMC [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -56,7 +51,6 @@
 - cazetv 2 — CazeTV 2 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - cinemax — Cinemax [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - combate — Combate [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- comedy central pluto tv br — Comedy Central Pluto TV BR (fonte publicada preservada; falha automática não remove identidade)
 - curta — Curta [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - detetives medicos — Detetives Medicos (fonte publicada preservada; falha automática não remove identidade)
 - discovery channel — Discovery Channel [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -80,9 +74,8 @@
 - globo bahia — Globo Bahia [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - globo rj — Globo RJ [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc cascavel hd — GLOBO RPC CASCAVEL HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc guarapuava hd — GLOBO RPC GUARAPUAVA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc londrina hd — GLOBO RPC LONDRINA HD (fonte publicada preservada; falha automática não remove identidade)
-- globo rpc maringá fhd — GLOBO RPC MARINGÁ FHD (fonte publicada preservada; falha automática não remove identidade)
+- globo rpc maringá hd — GLOBO RPC MARINGÁ HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc paranavaí hd — GLOBO RPC PARANAVAÍ HD (fonte publicada preservada; falha automática não remove identidade)
 - globo rpc ponta grossa hd — GLOBO RPC PONTA GROSSA HD (fonte publicada preservada; falha automática não remove identidade)
 - globo sp — Globo SP [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
@@ -108,16 +101,21 @@
 - mtv jovens e maes — MTV Jovens e Maes (720p) (fonte publicada preservada; falha automática não remove identidade)
 - mtv pluto tv br — MTV Pluto TV BR (fonte publicada preservada; falha automática não remove identidade)
 - mtv reality (united states) — MTV Reality (United States) (720p) (fonte publicada preservada; falha automática não remove identidade)
+- mtv shore — MTV Shore (fonte publicada preservada; falha automática não remove identidade)
 - multishow — Multishow [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - music box brazil — Music Box Brazil [Candidata externa] (fonte publicada preservada; falha automática não remove identidade)
 - nick jr. club (united states) br — Nick Jr. Club (United States) BR (720p) (fonte publicada preservada; falha automática não remove identidade)
 - nickelodeon classico — Nickelodeon Classico (720p) (fonte publicada preservada; falha automática não remove identidade)
 - nickelodeon teen — Nickelodeon Teen (720p) (fonte publicada preservada; falha automática não remove identidade)
 - nickelodeon toons — Nickelodeon Toons (720p) (fonte publicada preservada; falha automática não remove identidade)
+- o reino infantil — O Reino Infantil (fonte publicada preservada; falha automática não remove identidade)
 - oggy e as baratas tontas — Oggy e as Baratas Tontas (fonte publicada preservada; falha automática não remove identidade)
 - paramount plus 1 — Paramount Plus 1 [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
+- plenitude tv — Plenitude TV (fonte publicada preservada; falha automática não remove identidade)
+- pluto tv animais — Pluto TV Animais (fonte publicada preservada; falha automática não remove identidade)
 - pluto tv bang bang — Pluto TV Bang Bang (fonte publicada preservada; falha automática não remove identidade)
 - pluto tv canal uol — Pluto TV Canal UOL (720p) (fonte publicada preservada; falha automática não remove identidade)
+- pluto tv cine classicos — Pluto TV Cine Classicos (fonte publicada preservada; falha automática não remove identidade)
 - pluto tv cine comedia (united states) br — Pluto TV Cine Comedia (United States) BR (fonte publicada preservada; falha automática não remove identidade)
 - pluto tv cine comedia romantica — Pluto TV Cine Comedia Romantica (fonte publicada preservada; falha automática não remove identidade)
 - pluto tv cine crime — Pluto TV Cine Crime (fonte publicada preservada; falha automática não remove identidade)
@@ -179,7 +177,6 @@
 - universal reality — Universal Reality [FHD · 1920x1080] (fonte publicada preservada; falha automática não remove identidade)
 - universal tv — Universal TV [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - warner — Warner [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
-- woohoo — Woohoo [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 - x sports — X Sports [HD · 1280x720] (fonte publicada preservada; falha automática não remove identidade)
 
 ## Novos canais (0)
